@@ -67,4 +67,4 @@ Set each `*_WEBHOOK` variable to that stack's Portainer webhook URL, e.g. under 
 
 ## Development
 
-`main` is protected: changes go through a pull request. Pull requests build the image as a check; merging to `main` builds and publishes it to GHCR.
+`main` is protected: changes go through a pull request. Builds use the shared `docker-publish` workflow. Pull requests build the image as a check, and merging to `main` publishes it to GHCR.
